@@ -1,3 +1,10 @@
+> [!WARNING]
+> **Experimental GPU Acceleration Demo — Not a Source of Truth**
+>
+> This repository is a **research prototype and proof-of-concept demonstrating GPU/CUDA speedup potential**. It has **not** been formally validated for clinical, diagnostic, operational, or production scientific use — please **do not** use it as a sole source of truth or for medical, clinical, or mission-critical decisions.
+>
+> I'd love to explore **independent validation, edge-case testing, and comparisons against reference CPU pipelines** — if you're a domain expert or researcher interested in verifying or extending these results, please open an issue or PR!
+
 <h1 align="center">
   <img alt="Steppe" src="https://raw.githubusercontent.com/suzuenhasa/steppecu/main/docs/assets/steppe-logo.png" width="680">
 </h1>
